@@ -1,0 +1,15 @@
+{% assign news = site.data.personal.news | sort: 'date' | reverse %}
+{% assign latest_news = news | slice: 0, 5 %}
+{% assign older_news = news | slice: 5, news.size %}
+<section class="news-band" id="news">
+  <div class="wrap">
+    <h2>News</h2>
+    {% include components/news-list.html items=latest_news %}
+    {% if older_news.size > 0 %}
+      <details class="more-news">
+        <summary>More News</summary>
+        {% include components/news-list.html items=older_news %}
+      </details>
+    {% endif %}
+  </div>
+</section>

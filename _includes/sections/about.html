@@ -1,0 +1,26 @@
+{% assign profile = site.data.personal.about %}
+{% capture biography -%}
+{{ profile.biography }}
+
+[contact-email]: mailto:{{ profile.email }}
+{%- endcapture %}
+<section class="wrap profile" id="about" aria-labelledby="profile-name">
+  <div class="identity">
+    <div class="portrait-frame">
+      <img src="{{ profile.portrait.path | relative_url }}" alt="{{ site.title | escape }}" width="{{ profile.portrait.width }}" height="{{ profile.portrait.height }}">
+    </div>
+    <div class="name-block">
+      <h1 id="profile-name">{{ site.title | escape }}</h1>
+      <p class="appointment">{{ profile.role | escape }}, {{ profile.institution | escape }}</p>
+      <div class="contact-block" role="group" aria-label="Contact and profiles">
+        <a href="https://www.google.com/maps/search/?api=1&amp;query={{ profile.address | url_encode }}">{{ profile.office | escape }} · {{ profile.address | escape }}</a>
+        <a href="mailto:{{ profile.email | escape }}">Email: {{ profile.email | replace: '@', '[at]' | escape }}</a>
+        <div class="profile-links">
+          <a href="https://scholar.google.com/citations?user={{ profile.scholar_id | url_encode }}">{% include components/icon.html name="scholar" %}Google Scholar</a>
+          <a href="https://www.linkedin.com/in/{{ profile.linkedin | url_encode }}/">{% include components/icon.html name="linkedin" %}LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="bio">{{ biography | markdownify }}</div>
+</section>

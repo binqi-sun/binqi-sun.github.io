@@ -1,0 +1,11 @@
+institution: Technical University of Munich
+courses:
+  - name: Concepts and Software Design for Cyber-Physical Systems
+    type: Master’s Lab
+    years: 2021–2026
+  - name: Advanced Seminar on Safe Cyber-Physical Systems
+    type: Master’s Seminar
+    years: 2022–2026
+  - name: "Cyber-Physical Systems Lab: Autonomous Applications"
+    type: Master’s Tutorial
+    years: "2021"

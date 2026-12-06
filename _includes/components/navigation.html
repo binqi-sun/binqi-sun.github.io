@@ -1,0 +1,7 @@
+{% for item in site.data.navigation %}
+  {% if item.page and page.url == item.page %}
+    <a href="{{ item.page | relative_url }}" aria-current="page">{{ item.title | escape }}</a>
+  {% else %}
+    <a href="{{ '/' | relative_url }}#{{ item.section | escape }}">{{ item.title | escape }}</a>
+  {% endif %}
+{% endfor %}

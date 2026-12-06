@@ -1,0 +1,9 @@
+<section class="section wrap" id="publications">
+  <div class="section-heading">
+    <h2>Selected Publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">All Publications</a>
+  </div>
+  {% for paper in site.data.personal.publications.featured %}
+    {% include components/publication.html paper=paper %}
+  {% endfor %}
+</section>

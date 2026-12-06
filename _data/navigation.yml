@@ -1,0 +1,9 @@
+- title: News
+  section: news
+- title: Awards
+  section: awards
+- title: Publications
+  section: publications
+  page: /publications/
+- title: Teaching
+  section: teaching

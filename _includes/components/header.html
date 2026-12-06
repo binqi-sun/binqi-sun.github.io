@@ -1,0 +1,16 @@
+<header class="site-header">
+  <nav class="wrap site-nav" aria-label="Main">
+    <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+    <div class="nav-controls">
+      <div class="nav-links">{% include components/navigation.html %}</div>
+      <details class="mobile-menu">
+        <summary>Menu</summary>
+        <div class="mobile-links">{% include components/navigation.html %}</div>
+      </details>
+      <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false" title="Switch to dark mode" hidden>
+        {% include components/icon.html name="moon" %}
+        {% include components/icon.html name="sun" %}
+      </button>
+    </div>
+  </nav>
+</header>

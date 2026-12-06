@@ -1,0 +1,33 @@
+{%- assign paper = include.paper -%}
+<article class="publication" id="{{ paper.key | escape }}">
+  {% if paper.abbr != "" %}<span class="venue-label">{{ paper.abbr | escape }}</span>{% endif %}
+  <div class="publication-content">
+    <h3>{{ paper.title | escape }}</h3>
+    <div class="meta authors">
+      {%- for author in paper.authors -%}
+        {%- unless forloop.first -%}{{ ', ' }}{%- endunless -%}
+        {%- if author.self -%}
+          <strong>{{ author.name | escape }}</strong>
+        {%- else -%}
+          {{ author.name | escape }}
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+    <div class="meta publication-venue">{% if paper.venue != "" %}<em>{{ paper.venue | escape }}</em>, {% endif %}{{ paper.year }}</div>
+    {% if paper.note != "" %}
+      <div class="publication-note{% if paper.note == 'Best Paper Award' %} award-note{% endif %}">
+        {% if paper.note == 'Best Paper Award' %}{% include components/icon.html name="award" %}{% endif %}
+        {{ paper.note | escape }}
+      </div>
+    {% endif %}
+    <div class="publication-actions">
+      {% if paper.bibtex %}
+        <details><summary>Bib</summary><pre><code>{{ paper.bibtex | escape }}</code></pre></details>
+      {% endif %}
+      {% for link in paper.links %}
+        {% assign prefix = link.url | slice: 0 %}
+        <a href="{% if prefix == '/' %}{{ link.url | relative_url | escape }}{% else %}{{ link.url | escape }}{% endif %}">{{ link.label }}</a>
+      {% endfor %}
+    </div>
+  </div>
+</article>

@@ -1,0 +1,8 @@
+<section class="section wrap" id="awards">
+  <h2>Awards</h2>
+  <ul class="award-list">
+    {% for award in site.data.personal.awards %}
+      <li><strong>{{ award.year }}</strong><span>{{ award.title | escape }}</span></li>
+    {% endfor %}
+  </ul>
+</section>

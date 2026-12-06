@@ -1,0 +1,8 @@
+<ul class="news-list">
+  {% for item in include.items %}
+    <li>
+      <time datetime="{{ item.date | date: '%Y-%m-%d' }}">{{ item.date | date: '%b %-d, %Y' }}</time>
+      <div>{{ item.text | markdownify }}</div>
+    </li>
+  {% endfor %}
+</ul>

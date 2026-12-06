@@ -1,0 +1,71 @@
+- date: "2026-10-31"
+  text: |-
+    Our paper "Strict Partitioning for Real-Time Configurable Non-Preemptive Gang Tasks" is accepted as a regular paper in an upcoming issue of the IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems (TCAD).
+
+- date: "2026-06-02"
+  text: |-
+    Our paper: Time- and energy-aware allocation of core-coupled memory for embedded microcontrollers is accepted for publication in ACM Transactions on Embedded Computing Systems.
+
+- date: "2026-01-29"
+  text: |-
+    I will present our paper: AI Inference in the Heat: Thermal-Aware Strict Partitioning for Configurable Real-Time Gang Tasks in RTAS 2026, Saint Malo, France.
+
+- date: "2026-01-27"
+  text: |-
+    Our paper: ProfInfer: An eBPF-based Fine-Grained LLM Inference Profiler is accepted in MLSys 2026.
+
+- date: "2025-07-31"
+  text: |-
+    Two papers accepted at EMSOFT 2025! I will present our paper: SAPar: A Surrogate-Assisted DNN Partitioner for Efficient Inferences on Edge TPU Pipelines in Taipei.
+
+- date: "2025-06-11"
+  text: |-
+    Our paper: RestoreML: Practical Unsupervised Tuning of Deployed Intelligent IoT Systems got the Best Paper Award in DCOSS 2025.
+
+- date: "2025-06-06"
+  text: |-
+    Our Position Paper: Deep reinforcement learning for real‑time resource management is accepted for publication in Real-Time Systems.
+
+- date: "2025-06-01"
+  text: |-
+    I will present our paper: Multi-Objective Memory Bandwidth Regulation and Cache Partitioning for Multicore Real-Time Systems in ECRTS 2025, Brussels, Belgium.
+
+- date: "2025-01-10"
+  text: |-
+    Our paper: Response Time Analysis and Optimal Priority Assignment for Global Non-Preemptive Fixed-Priority Rigid Gang Scheduling is accepted as a regular paper in an upcoming issue of the IEEE Transactions on Parallel and Distributed Systems.
+
+- date: "2024-06-14"
+  text: |-
+    Our paper: Minimizing cache usage with fixed-priority and earliest deadline first scheduling is accepted for publication in Real-Time Systems.
+
+- date: "2024-02-27"
+  text: |-
+    I will present our paper: Partitioned Scheduling and Parallelism Assignment for Real-Time DNN Inference Tasks on Multi-TPU in DAC 2024, San Francisco, USA.
+
+- date: "2024-01-21"
+  text: |-
+    I will present our paper: Strict Partitioning for Sporadic Rigid Gang Tasks in RTAS 2024, Hong Kong, China.
+
+- date: "2023-12-24"
+  text: |-
+    Our paper: Edge Generation Scheduling for DAG Tasks using Deep Reinforcement Learning is accepted as a regular paper in an upcoming issue of the IEEE Transactions on Computers.
+
+- date: "2023-09-20"
+  text: |-
+    I will present our paper: Co-Optimizing Cache Partitioning and Multi-Core Task Scheduling: Exploit Cache Sensitivity or Not? in RTSS 2023, Taipei.
+
+- date: "2023-06-09"
+  text: |-
+    Our paper: Minimizing Cache Usage for Real-time Systems got the Best Paper Award in RTNS 2023.
+
+- date: "2023-04-27"
+  text: |-
+    I will attend the 2023 ACM Europe Summer School on “HPC Computer Architectures for AI and Dedicated Applications” in Barcelona, Spain.
+
+- date: "2023-04-05"
+  text: |-
+    I will present our paper: Minimizing Cache Usage for Real-time Systems in RTNS 2023, Dortmund, Germany.
+
+- date: "2023-03-30"
+  text: |-
+    I will present our paper: Schedulability Analysis of Non-preemptive Sporadic Gang Tasks on Hardware Accelerators in RTAS 2023, San Antonio, USA.

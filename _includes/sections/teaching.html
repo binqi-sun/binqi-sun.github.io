@@ -1,0 +1,11 @@
+<section class="section wrap" id="teaching">
+  <h2>Teaching</h2>
+  <ul class="course-list">
+    {% for course in site.data.personal.teaching.courses %}
+      <li>
+        <strong>{{ course.name | escape }}</strong>
+        <div class="meta">{{ course.type | escape }} · {{ site.data.personal.teaching.institution | escape }} · {{ course.years | escape }}</div>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

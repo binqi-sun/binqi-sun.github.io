@@ -1,4 +1,0 @@
-User-agent: *
-Disallow:
-
-Sitemap: https://binqi-sun.github.io/sitemap.xml

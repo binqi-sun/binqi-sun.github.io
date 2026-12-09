@@ -1,0 +1,72 @@
+---
+layout: default
+permalink: /unsw/
+title: UNSW
+description: Situated Intelligence Systems Lab at UNSW Sydney and PhD opportunities for a 2028 start.
+noindex: true
+navigation:
+  - title: UNSW Sydney
+    section: unsw-sydney
+  - title: Situated Intelligence Systems Lab
+    section: situated-intelligence-systems-lab
+  - title: Openings
+    section: openings
+banner:
+  path: /assets/img/unsw-jacaranda.webp
+  alt: Purple jacaranda blossoms fill the foreground beneath the white UNSW lettering on a campus building.
+  width: 2170
+  height: 725
+  caption: Jacarandas at UNSW Kensington. Photo illustration.
+---
+<main class="wrap group-page" id="main">
+  <h1 class="visually-hidden">Situated Intelligence Systems Lab at UNSW Sydney</h1>
+
+  {% if page.banner.path %}
+    <figure class="page-banner">
+      <img src="{{ page.banner.path | relative_url }}" alt="{{ page.banner.alt | escape }}"{% if page.banner.width and page.banner.height %} width="{{ page.banner.width }}" height="{{ page.banner.height }}"{% endif %}>
+      {% if page.banner.caption %}
+        <figcaption>{{ page.banner.caption | escape }}</figcaption>
+      {% endif %}
+    </figure>
+  {% else %}
+    <div class="page-banner banner-placeholder">Banner image</div>
+  {% endif %}
+
+  <section id="unsw-sydney" aria-labelledby="unsw-sydney-title">
+    <h2 id="unsw-sydney-title">UNSW Sydney</h2>
+    {{ site.data.unsw.about.introduction | markdownify }}
+  </section>
+
+  <section class="section" id="situated-intelligence-systems-lab" aria-labelledby="lab-title">
+    <h2 id="lab-title">Situated Intelligence Systems Lab</h2>
+    {{ site.data.unsw.about.lab | markdownify }}
+  </section>
+
+  <section class="section openings" id="openings" aria-labelledby="openings-title">
+    <h2 id="openings-title">Openings</h2>
+    {% assign openings = site.data.unsw.openings %}
+    {% if openings.size > 0 %}
+      {% for opening in openings %}
+        <article>
+          <h3>
+            {% if opening.url %}
+              <a href="{{ opening.url | escape }}">{{ opening.title | escape }}</a>
+            {% else %}
+              {{ opening.title | escape }}
+            {% endif %}
+          </h3>
+          {% if opening.description %}
+            {% capture description -%}
+{{ opening.description }}
+
+[contact-email]: mailto:{{ site.data.personal.about.email }}
+            {%- endcapture %}
+            {{ description | markdownify }}
+          {% endif %}
+        </article>
+      {% endfor %}
+    {% else %}
+      <p>Coming soon.</p>
+    {% endif %}
+  </section>
+</main>

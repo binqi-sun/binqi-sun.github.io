@@ -86,6 +86,16 @@ summary { cursor: pointer; }
 
 h1, h2, h3 { line-height: 1.16; }
 
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
 h2 {
   margin: 0 0 28px;
   font-size: clamp(25px, 3vw, 32px);
@@ -408,6 +418,31 @@ h2 {
   letter-spacing: -.04em;
 }
 
+.group-page { padding-top: 12px; }
+.group-page h2 { font-weight: 700; }
+.group-page .section { padding-top: 48px; }
+.group-page section > :last-child { margin-bottom: 0; }
+
+.openings article + article { margin-top: 2rem; }
+
+.openings h3,
+.openings h4 {
+  margin: 0 0 .75rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.openings h3 { font-size: clamp(20px, 2.4vw, 23px); }
+
+.openings h4 {
+  margin-top: 1.5rem;
+  font-size: clamp(17px, 2vw, 18px);
+}
+
+.openings ul { padding-inline-start: 1.4rem; }
+.openings li + li { margin-top: .35rem; }
+.openings .scholarship-list { font-size: .9375rem; }
+
 .page-banner { margin: 0 0 1.5rem; }
 
 .page-banner img {
@@ -470,6 +505,7 @@ h2 {
   .bio { margin-top: 25px; }
   .news-band { margin-top: 40px; padding-block: 34px; }
   .section { padding-top: 46px; }
+  .group-page .section { padding-top: 40px; }
   .section-heading h2 { margin: 0; }
 
   .news-list li, .award-list li, .publication {
